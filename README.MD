@@ -115,70 +115,65 @@ Request Body:
 "reservationId": "reservation_id"
 }
 
-## Installation
+Installation
 
-### Clone Repository
+1. Clone Repository
 
-```bash
-git clone <repository-url>
-```
+   git clone <repository-url>
 
-### Backend Setup
+2. Setup Environment Variables
 
-```bash
-cd backend
-npm install
-npm run dev
-```
+   Backend (.env)
 
-## Database Seeding
+Create a .env file inside the backend directory:
 
-The project includes a seed script to populate the database with sample events and seats for testing purposes.
+    PORT=5000
+    MONGO_URI=your_mongodb_connection_string
+    JWT_SECRET=supersecretkey
 
-### Run Seed Script
+    Frontend (.env)
 
-```bash
-npm run seed
-```
+    Create a .env file inside the frontend directory:
 
-This command will:
+    VITE_API_URL=http://localhost:5000/api
 
-- Create sample events
-- Generate seats for each event
-- Populate the database with test data
+3. Install Backend Dependencies
 
-### Sample Data
+   cd backend
+   npm install
 
-After running the seed script, you will have:
+4. Seed Database
 
-- Multiple events available for booking
-- Pre-generated seat layouts
-- Ready-to-test booking scenarios
+   npm run seed
 
-### Frontend Setup
+   This command will:
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+   -Create sample events
+   -Generate seats for each event
+   -Populate the database with test data
 
-## Environment Variables
+5. Start Backend Server
 
-Create a `.env` file in the backend directory:
+   npm run dev 
+   
+6. Install Frontend Dependencies
 
-```env
-PORT=5000
-MONGO_URI=mongodb_connection_string
-JWT_SECRET=supersecretkey
-```
+   cd frontend
+   npm install 
+   
+7. Start Frontend
 
-Create a `.env` file in the frontend directory:
+   npm run dev 
+   
+8. Open Application
 
-```env
-VITE_API_URL=http://localhost:5000/api
+Visit:
+
+http://localhost:5173
+
 ```
 
 ## Developer
 
 **Saurabh Mishra**
+```
